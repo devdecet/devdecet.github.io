@@ -11,7 +11,7 @@ https://medium.com/@tr15t4n/how-to-use-a-custom-squarespace-domain-with-github-p
 
 Pushing:
 
-cd /Users/devisdecet/Dropbox/projects/outreach/devdecet.github
+cd /Users/devisdecet/Dropbox/outreach/devdecet.github
 git remote -v 
 
 # stage all changes
